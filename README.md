@@ -25,6 +25,7 @@ Built-in Entra ID roles grant users specific administrative permissions across t
 <img width="1911" height="980" alt="1 Role-Based Access Control" src="https://github.com/user-attachments/assets/91bafef2-a7b7-4367-8737-5408affbc10f" />
 
 4: Select the Roles & Admins tab then select Helpdesk Administrator
+
 5: Select + Add Assignments then select Bruce Wayne then Add
 
 
