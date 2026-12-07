@@ -139,6 +139,17 @@ Group-based licensing allows licenses to be assigned once at the group level rat
 <img width="1911" height="982" alt="13 Confirming licenses are there" src="https://github.com/user-attachments/assets/71a5bced-5f32-4af5-87cf-9de082772c4a" />
 
 
+---
+### Takeaways
+
+- Least privilege starts with picking the right role. Assigning User Administrator to John Smith and Helpdesk Administrator to Bruce Wayne gives each person only the permissions their function needs, instead of broad access for everyone.
+
+- Administrative Units scope a role to a defined set of users. A role assigned at the tenant level applies to everyone, while AU-IT-Department limits administration to the IT department users. That is delegated administration.
+
+- Assign roles to groups, not individuals. RG-Helpdesk-Admins is a role-assignable group, so Peter Parker inherited Helpdesk Administrator through membership. Granting or removing access becomes a group membership change, and role access stays easy to audit.
+
+
+
 
 
 
