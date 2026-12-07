@@ -76,6 +76,10 @@ Administrative Units limit administrative roles to a defined set of users rather
 <img width="1896" height="981" alt="Screenshot 2026-12-04 150254" src="https://github.com/user-attachments/assets/f1f65356-f1a8-4809-a852-ee9ccc4c3ee1" />
 
 
+---
+### Part 3: Dynamic Groups
+
+
 
 
 
