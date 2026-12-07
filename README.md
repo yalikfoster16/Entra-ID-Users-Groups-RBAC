@@ -78,6 +78,70 @@ Administrative Units limit administrative roles to a defined set of users rather
 
 ---
 ### Part 3: Dynamic Groups
+Dynamic groups automatically manage membership based on rules evaluated against user attributes, rather than requiring manual add/remove actions. This eliminates administrative overhead and ensures group membership stays accurate as user attributes (such as department) change over time.
+
+1: In the Entra ID dropdown select Groups then open the All Groups tab then press New Group
+
+2: Create a Group with the following information:
+- Group Type: Security
+- Group Name: DG-IT-Department
+- Dynamic Group: Auto-Populated by Department Attribute
+- Membership Type Dynamic User
+
+<img width="1902" height="981" alt="9 Dynamic Groups" src="https://github.com/user-attachments/assets/744e6227-cbe6-4ce9-96d8-f1112618f73f" />
+
+3: Click Add Dynamic Query
+
+4: Then configure a Rule using the following information
+- Property: Department
+- Operator: Equals
+- Value: IT
+
+<img width="1916" height="972" alt="10 making a dynamic query" src="https://github.com/user-attachments/assets/6dcbbd34-baee-466a-8ff1-bc143ed1d097" />
+
+5: Press save then Create
+
+6: On the Groups page select the DG-IT-Department group then open the Members tab
+
+7: Confirm John Smith, Peter Parker, and Bruce Wayne appear on the Direct Members page
+
+<img width="1887" height="982" alt="11 (Dynamic Groups) Confirming that all my IT guys are in this dynamic group based on the attritbutes" src="https://github.com/user-attachments/assets/584a5765-719d-452f-9797-7cebc59789ab" />
+
+
+---
+### Part 4: Group-Based Licensing 
+Group-based licensing allows licenses to be assigned once at the group level rather than individually to each user. Members of the group automatically inherit the license, streamlining license management and ensuring consistent license assignment across a department or team.
+
+1: In the Entra ID dropdown select Groups then open the All Groups
+
+2: Select the SG-IT-Staff group then open the Members tab then Add Members
+
+3: Add Bruce Wayne then press Select
+
+<img width="1897" height="973" alt="Screenshot 2026-12-07 150239" src="https://github.com/user-attachments/assets/28c04c65-ac20-4139-8a38-82948e06198f" />
+
+4: In the SG-IT-Staff group open the licenses page then press the Go to M365 Admin Center link
+
+5: Open the Groups dropdown on the left side of the screen then select All Groups
+
+6: Open the Security Groups tab then select the SG-IT-Staff group
+
+7: Go to the Licenses and Apps tab then check Microsoft Entra ID P2 then Save Changes then Save
+
+<img width="1911" height="976" alt="12 Group-Based Licensing" src="https://github.com/user-attachments/assets/e5dfd44f-7c06-4eee-8131-7193bb00e1d9" />
+
+8: In the Entra ID dropdown select User
+
+9: Select Bruce Wayne then open the Licenses tab
+
+10: Confirm the Microsoft Entra ID P2 license appears
+
+<img width="1911" height="982" alt="13 Confirming licenses are there" src="https://github.com/user-attachments/assets/71a5bced-5f32-4af5-87cf-9de082772c4a" />
+
+
+
+
+
 
 
 
