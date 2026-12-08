@@ -148,7 +148,36 @@ Group-based licensing allows licenses to be assigned once at the group level rat
 
 - Assign roles to groups, not individuals. RG-Helpdesk-Admins is a role-assignable group, so Peter Parker inherited Helpdesk Administrator through membership. Granting or removing access becomes a group membership change, and role access stays easy to audit.
 
+- Dynamic groups tie access to user attributes. DG-IT-Department uses the rule Department Equals IT, so John, Peter, and Bruce were added automatically. Membership stays accurate as attributes change, but only if the underlying attribute data is clean.
 
+- License once at the group level. Assigning Microsoft Entra ID P2 to SG-IT-Staff means anyone added to the group, like Bruce Wayne, inherits the license automatically. This keeps licensing consistent and simplifies onboarding and offboarding.
+
+- Structure comes before automation. Lab 1's users and department groups made this lab possible. Roles, AUs, dynamic rules, and licensing all depend on well-organized identities.
+
+
+---
+### What I learned 
+
+- How to assign built-in Entra ID roles to users and verify the assignments
+
+- How to choose between User Administrator and Helpdesk Administrator based on job function
+
+- How to create an Administrative Unit and add members to scope administration
+
+- How to create a role-assignable security group and assign it to an Entra role
+
+- How to confirm inherited roles on a user's Assigned Roles tab
+
+- How to create a dynamic user group with a membership rule based on the Department attribute
+
+- How to verify automatic membership on the group's Members page
+
+- How to add members to a security group and assign a license to the group through the Microsoft 365 Admin Center
+
+- How to confirm a group-assigned license on a user's Licenses tab
+
+
+---
 
 
 
